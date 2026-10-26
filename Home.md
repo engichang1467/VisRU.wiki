@@ -11,6 +11,10 @@ A full MCP tool session reconstructed from `sample_data/.visru/` (registry, 35 a
 
 Source in the repo: `personals/example/mcp_tools/`.
 
+## Evaluation
+
+- **[Eval: Baseline vs Full](Eval-Baseline-vs-Full)** — VisRU agent vs single-pass baseline on 100 V* Bench questions: accuracy, per-category split, ledger-status calibration, cost, caveats.
+
 ## Tool set covered
 
 | Tool | Purpose |
